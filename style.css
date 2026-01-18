@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2em;
+  font-weight: bold;
+  display: grid;
+  place-items: center;
+  margin-top: 7em;
+}
+#myLabel {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 2em;
+}
+#myInput {
+  border: 2px solid #333;
+  border-radius: 8px;
+  width: 120px;
+  padding: 10px;
+  font-size: 1.2em;
+  font-weight: bold;
+  background-color:rgb(230, 226, 221);
+}
+#myButton {
+  padding: 10px 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  background-color:rgb(197, 196, 194);
+}
